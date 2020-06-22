@@ -11,7 +11,7 @@ There are many libraries already which do type checkings
 - TSD - https://github.com/SamVerschueren/tsd
 - DTSLink - https://github.com/microsoft/dtslint
 
-All we need to probably do is make a custom runner in jest that imports any one of the above mentioned libraries. We also need to make the assertions method public which can be done by leveraging global APIs available in jest (TODO: add references to the docs)
+All we need to probably do is make a custom runner in jest that imports any one of the above mentioned libraries. We also need to make the assertions method public which can be done by leveraging global APIs available in jest _(TODO: add references to the docs)_
 
 ## Thoughts:
 
@@ -26,3 +26,6 @@ I think it would be better to use DTSLint because it's maintained by Microsoft i
 1. For the first problem
     - We can either make a seperate process that runs the NPM commands and then parses data (more work, not perfomant)
     - Or we can hack through the library, run functions manually. (future support would be hard if the API changes on the library's side)
+
+## References
+- Custom Runners - https://jestjs.io/docs/en/configuration#runner-string
