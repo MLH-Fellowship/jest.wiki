@@ -19,3 +19,9 @@ The best way to understand contributing to the project is a guide that explains 
 - There are no references for the `initialize` function from `/packages/jest-circus/src/legacy-code-todo-rewrite/jestAdapterInit.ts`. It seems kinda confusing why is it present. And why is `legacy-todo-write` is present altogether, more precisely what legacy code is it serving?
 
     >
+
+<br>
+
+- Are event Emitters supported for third party test runners?
+
+    > Unfortunately, nope. This means you are mainly restricted from sending custom-messages to parent by worker-threads, as this process uses event emitters
